@@ -12,7 +12,7 @@ Redish will be listining on 6379 port of your machine, where it is started.
 
 --------------------------------------------------------------------
 
-For Linux server(Not yet tested by me):
+### # For Linux server(Not yet tested by me):
  Follow the below steps:
 
 Installation
@@ -38,7 +38,7 @@ References:
 https://redis.io/download
 
 -----------------------------------------------------------------------------------------------------------------
-# For Mac
+### # For Mac
 
 Install and config Redis on Mac OS X via Homebrew
 
