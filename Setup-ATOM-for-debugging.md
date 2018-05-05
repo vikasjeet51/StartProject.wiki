@@ -15,5 +15,7 @@ C:\Users\[userDirectory]\AppData\Local\atom\bin\apm install xatom-debug xatom-ui
 
 few importnat links:
 https://atom.io/packages/xatom-debug
+
 https://medium.com/javascript-tales/debugging-nodejs-with-atom-editor-baa56f7146ee
+
 http://willyelm.com/article/debugging-nodejs-with-atom-editor
