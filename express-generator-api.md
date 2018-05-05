@@ -6,15 +6,13 @@ Install the the generator globally
 
 npm install -g express-generator-api
 
-Create a repository from github with the project Name
-select .gitignore to Node and licence apache licence
-Initialize this repository with a README
-Click on create repository.
+express-api projectName
 
--------------------------------------------
-Download the repository on your local machine.
+References:
 
-----------------------------------------------
+https://www.npmjs.com/package/express-generator-api
+
+
 
 
 
