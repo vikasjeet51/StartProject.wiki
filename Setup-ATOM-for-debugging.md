@@ -11,7 +11,7 @@ copy the full path of apm command line script file in command prompt
 
 and run the below command:
 
-C:\Users\[userDirectory]\AppData\Local\atom\bin\apm install xatom-debug xatom-ui xatom-syntax
+C:\Users\[userDirectory]\AppData\Local\atom\bin\apm install xatom-debug xatom-debug-nodejs
 
 few importnat links:
 https://atom.io/packages/xatom-debug
